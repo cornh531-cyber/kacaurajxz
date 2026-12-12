@@ -1,0 +1,29 @@
+{
+  "turns": {
+    "turn_approach": {
+      "poses": 60,
+      "max_stance_drift_m_per_frame": 0,
+      "no_support_poses": 0,
+      "bbox_below_floor": 0
+    },
+    "turn_retreat": {
+      "poses": 30,
+      "max_stance_drift_m_per_frame": 0,
+      "no_support_poses": 0,
+      "bbox_below_floor": 0
+    },
+    "turn_face": {
+      "poses": 60,
+      "max_stance_drift_m_per_frame": 0,
+      "no_support_poses": 0,
+      "bbox_below_floor": 0
+    },
+    "turn_exit": {
+      "poses": 48,
+      "max_stance_drift_m_per_frame": 6.396352122465357e-06,
+      "no_support_poses": 0,
+      "bbox_below_floor": 0
+    }
+  },
+  "limitations": "Foot bounding-box approximation; no full leg mesh collision or optical realism validation."
+}

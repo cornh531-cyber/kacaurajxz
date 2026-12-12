@@ -1,0 +1,11 @@
+{
+  "name": "kacaurajxz-skill",
+  "version": "1.0.0",
+  "description": "Panduan skill animasi 3D Blender, gerak manusia, tekstur Poly Haven, dan contoh uji.",
+  "license": "Apache-2.0",
+  "bin": {"kacaurajxz": "bin/kacaurajxz.js"},
+  "files": ["bin", "skill", "README.md", "LICENSE", "THIRD-PARTY.md"],
+  "engines": {"node": ">=18"},
+  "keywords": ["animation", "blender", "ai-skill", "3d", "polyhaven"],
+  "publishConfig": {"access": "public"}
+}

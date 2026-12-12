@@ -1,0 +1,13 @@
+{
+  "frames": 180,
+  "fps": 60,
+  "max_palm_center_to_shaft_axis_m": 0.0,
+  "bounding_box_below_ground": 0,
+  "frames_without_near_floor_box": 0,
+  "intentional_overlap": "palm and shaft overlap to model gripping",
+  "limitations": [
+    "Geometric proximity does not prove a visually realistic hand grip.",
+    "BBox is not actual mesh contact; foot sliding and other collisions require review.",
+    "Procedural walk is not human motion capture."
+  ]
+}

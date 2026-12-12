@@ -1,0 +1,13 @@
+# Lampu di Ujung Gang — contoh uji terbaru
+
+`video-uji-terbaru.mp4`: video 30 detik, 720×1280, 60 fps dan narasi bahasa Indonesia. Perempuan berada di balik pintu dan berjalan keluar sekitar detik 18; ini contoh hasil revisi, bukan jaminan animasi realistis sempurna. `assets/video-sebelum-perbaikan.mp4` adalah input untuk skrip penambalan contoh. Naskah disetujui dalam percakapan: anak pulang melewati gang gelap, melihat teras tetangga belum menyala, mengetuk, tetangga menyalakan lampu, lalu anak berpamitan dan pergi.
+
+`source/build_scene.py` adalah scene setelah revisi kedatangan; `build_scene_v3.py` dan `build_scene_v2.py` adalah versi terdahulu. `assets/assets-v3.tar.gz` berisi pose GLB yang diekspor dari Blender; `audio*.wav` narasi dan `lantern_*.glb` aset lampu. `source/` berisi script ekspor/scene/render dan laporan audit terbatas. `examples/uji-gerak/source/` menyertakan Blender uji v7/v8 dan skrip terkait.
+
+## Reproduksi — operator teknis
+Ini arsip sumber eksperimental, **bukan pipeline siap instal sekali klik**. Memerlukan Blender kompatibel, renderer Jolteon Rust yang harus dibangun/diinstal sendiri, FFmpeg dengan libx264 dan Python. Skrip historis mengandung path absolut `/home/user/lampu_revisi`, `/home/user/lampu_gang`, `/home/user/jolteon-rust/target/release/jolteon`, `/home/user/temp-ff/...` dan `/home/user/Lampu-Ujung-Gang-Revisi-2.mp4`: sesuaikan semua path sesuai mesin atau buat struktur yang sepadan. Ekstrak `assets-v3.tar.gz` ke folder yang diharapkan, tempatkan audio/lampu di folder `lampu_gang`, dan video-sebelum-perbaikan pada path input; tinjau skrip sebelum eksekusi. `render_entrance.py` merender ulang frame 1020–1211 dan menyisipkannya ke video sebelum perbaikan, tidak membuat adegan lain dari nol. `render_movie.py` merender penuh 1800 frame; perhatikan nama outputnya sebelum menjalankan agar tidak menimpa file. Skrip ekspor memerlukan struktur .blend serta nama objek khusus yang digunakan proyek.
+
+Jolteon: https://github.com/wrong-nebula/jolteon ; Sculta: https://github.com/wrong-nebula/sculta . Aplikasi dan source pihak ketiga tidak dibundel; lisensi masing-masing berlaku. Tidak ada jaminan versi terkini kompatibel tanpa pengujian.
+
+## Audit & batas
+Sampel frame adegan kedatangan sudah ditinjau. Audit pose/foot dan laporan render terdahulu terbatas; renderer melaporkan strict FAIL pada seluruh frame render sebelumnya. Ada occlusion dan clipping yang mungkin disengaja, tetapi penyebab setiap kasus belum diaudit lengkap. Tidak ada bukti nol penetrasi, foot slip menyeluruh, realisme penuh, maupun kemiripan 90%. Penyuntingan adegan terbaru tidak disertai audit collision mesh menyeluruh.

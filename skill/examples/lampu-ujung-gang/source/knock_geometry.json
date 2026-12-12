@@ -1,0 +1,7 @@
+{
+  "hand_ymax_min": 0.5357498526573181,
+  "hand_ymax_max": 0.5513995885848999,
+  "door_front_y": 1.14,
+  "required_y_offset": 0.5866004114151,
+  "note": "Bounds from Blender hand pose before GLB export; approximate after import, visual review necessary."
+}

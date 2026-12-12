@@ -1,0 +1,17 @@
+{
+  "status": "NEEDS_MANUAL_REVIEW",
+  "frames": [
+    1,
+    360
+  ],
+  "step": 1,
+  "marked_objects": [],
+  "checks": 0,
+  "findings": [],
+  "limitations": [
+    "Only meshes with custom property audit_grounded=true are checked.",
+    "World-Z flat ground assumption; AABB is conservative and cannot identify true mesh contact.",
+    "Does not test collision, intentional intersections, camera boundaries, audio, or visual quality.",
+    "Human review and appropriate mesh/rig checks are required."
+  ]
+}

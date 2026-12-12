@@ -1,0 +1,10 @@
+{
+  "frames": 1800,
+  "fps": 60,
+  "resolution": "720x1280",
+  "rendered_frames_nan_zero": 1800,
+  "renderer_strict_fail_frames": 1800,
+  "strict_gate_note": "Renderer strict oracle flags frame-border cropping and/or object occlusion, which includes intended environment; not an all-clear. No full collision audit.",
+  "tools": "Jolteon Rust CPU renderer, Sculta lamp meshes, Blender for pose export, FFmpeg for muxing",
+  "limits": "Visual inspection is limited to sampled frames; The interior is a larger modeled room; its unseen areas and full-room usability are not audited. Door rotates. No comprehensive body/door collision audit. Motion and shading are stylized. Target 90% similarity not validated."
+}

@@ -1,0 +1,13 @@
+{
+  "method": "one per-frame procedural foot target, stance 18/30 frames; cube bounding boxes, flat z=0",
+  "frames": 150,
+  "max_stance_frame_displacement_m": 0.0,
+  "max_stance_ground_error_m": 0.0,
+  "frames_no_support": 0,
+  "foot_box_below_ground_count": 0,
+  "limitations": [
+    "Procedural approximation for blocky characters, not captured human motion.",
+    "BBox is not mesh-level collision detection.",
+    "No automated check for knee/limb/body intersections, umbrella hand contact, or all other scene objects."
+  ]
+}

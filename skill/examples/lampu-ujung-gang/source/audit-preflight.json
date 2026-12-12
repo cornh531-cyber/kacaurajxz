@@ -1,0 +1,12 @@
+{
+  "walk_pose_files_unique_of_60": 60,
+  "approach_stance_max_horizontal_displacement_per_frame_m": 5.705633299157853e-09,
+  "approach_stance_height_flags": 0,
+  "neighbor_head_scale_gltf": [
+    0.7600001096725464,
+    0.7599999904632568,
+    0.7599999904632568
+  ],
+  "knock_approx_min_gap_m": 0.0020000000000000018,
+  "review_scope": "Approach frames 0-329 foot nodes only; approximate hand AABB before import; manual 8 stills. Not a full mesh collision check, no claim of zero sliding on turns/deceleration, no guarantee of reference similarity."
+}

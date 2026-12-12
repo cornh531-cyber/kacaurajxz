@@ -1,0 +1,92 @@
+[
+  {
+    "asset": "brick_wall_04",
+    "map": "Diffuse",
+    "resolution": "1k",
+    "filename": "brick_wall_04/brick_wall_04_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_diff_1k.jpg",
+    "md5": "9f20edcc57e6269093774a0a710417f2",
+    "size": 952068,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "brick_wall_04",
+    "map": "nor_gl",
+    "resolution": "1k",
+    "filename": "brick_wall_04/brick_wall_04_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_nor_gl_1k.jpg",
+    "md5": "307d7db8143ec4dffa19b5f0cfd4d644",
+    "size": 1259252,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "brick_wall_04",
+    "map": "Rough",
+    "resolution": "1k",
+    "filename": "brick_wall_04/brick_wall_04_rough_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_04/brick_wall_04_rough_1k.jpg",
+    "md5": "a49e47fe14e372cbc81b288f88fc6fa7",
+    "size": 538519,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "concrete_floor_01",
+    "map": "Diffuse",
+    "resolution": "1k",
+    "filename": "concrete_floor_01/concrete_floor_01_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_01/concrete_floor_01_diff_1k.jpg",
+    "md5": "187065cfc20a35eb421eac6d4f38c58f",
+    "size": 755740,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "concrete_floor_01",
+    "map": "nor_gl",
+    "resolution": "1k",
+    "filename": "concrete_floor_01/concrete_floor_01_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_01/concrete_floor_01_nor_gl_1k.jpg",
+    "md5": "3862d48eb9495b302652cac825738876",
+    "size": 909898,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "concrete_floor_01",
+    "map": "Rough",
+    "resolution": "1k",
+    "filename": "concrete_floor_01/concrete_floor_01_rough_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_01/concrete_floor_01_rough_1k.jpg",
+    "md5": "3d374d86d7a43b93eed95d0d8957759c",
+    "size": 354529,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "wood_floor_deck",
+    "map": "Diffuse",
+    "resolution": "1k",
+    "filename": "wood_floor_deck/wood_floor_deck_diff_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor_deck/wood_floor_deck_diff_1k.jpg",
+    "md5": "186a695239216a4b9dc970a87d6dbb15",
+    "size": 925789,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "wood_floor_deck",
+    "map": "nor_gl",
+    "resolution": "1k",
+    "filename": "wood_floor_deck/wood_floor_deck_nor_gl_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor_deck/wood_floor_deck_nor_gl_1k.jpg",
+    "md5": "dddabd549ede92e370d5268b0d895179",
+    "size": 665094,
+    "license": "CC0-1.0"
+  },
+  {
+    "asset": "wood_floor_deck",
+    "map": "Rough",
+    "resolution": "1k",
+    "filename": "wood_floor_deck/wood_floor_deck_rough_1k.jpg",
+    "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_floor_deck/wood_floor_deck_rough_1k.jpg",
+    "md5": "ff891ac48e0a9db02a665d2ae9bba36a",
+    "size": 658448,
+    "license": "CC0-1.0"
+  }
+]
