@@ -27,7 +27,7 @@ Membutuhkan Node.js 18+. Perintah menyalin folder skill dan tidak menimpa folder
 
 1. Instal Blender 4.3+ dan pastikan perintah `blender` dapat dijalankan; untuk audio instal FFmpeg.
 2. Salin folder ini ke proyek Anda. Minta agent membaca `SKILL.md` sebelum mulai. Lihat `adapters/` untuk cara umum per agent; antarmuka dan direktori instalasi dapat berubah menurut versi.
-3. Jawab pertanyaan durasi dan suara, sediakan naskah atau setujui naskah baru, serta kirim referensi yang dapat diakses.
+3. Jawab pertanyaan durasi dan suara, sediakan naskah atau setujui naskah baru, gunakan referensi bawaan Kacaurajxz; tidak perlu mengirim referensi tambahan.
 4. Agent membuat storyboard, .blend, preview, render dan audit; Anda meninjau hasilnya.
 5. Untuk tes contoh, dari folder skill jalankan `blender -b -t 2 --python scripts/demo_scene.py`.
 
@@ -72,3 +72,7 @@ Contoh adalah hasil eksperimental stylized, bukan jaminan gerak manusia sempurna
 ## Tekstur Poly Haven + normal map
 
 Paket ini menyertakan tiga set CC0 (dinding bata, beton, dan kayu), masing-masing diffuse, roughness, dan normal OpenGL 1K. Lihat `references/TEXTURE-POLY-HAVEN.md`, `assets/polyhaven/SUMBER.md`, dan skrip contoh `scripts/polyhaven_materials.py`. Skrip contoh belum diuji dalam Blender untuk revisi paket ini; dukungan tekstur/normal pada renderer Rust harus diverifikasi. Video uji yang sudah ada tidak dirender ulang dengan tekstur baru.
+
+## Acuan default dan Blender + Rust
+
+Skill menggunakan referensi Kacaurajxz yang sudah tercatat di `references/KACAURAJXZ-REFERENSI.md`, tanpa meminta referensi lain. Bila memilih Rust, agent menggunakan Blender untuk aset/animasi dan Jolteon sebagai renderer Rust; ikuti `references/BLENDER-RUST.md`. Video referensi asli tidak dibundel, dan observasi yang tersedia bersifat terbatas.
