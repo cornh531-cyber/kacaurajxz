@@ -1,6 +1,6 @@
 # Panduan gerak manusia dan interaksi
 
-Panduan produksi untuk karakter stylized yang bergerak meyakinkan; bukan rekaman motion capture dan bukan jaminan akurat secara biomekanik. Gunakan footage referensi yang benar-benar bisa ditonton serta izin yang memadai. Catat apa yang ditonton dan keterbatasannya.
+Panduan produksi untuk karakter stylized yang bergerak meyakinkan; bukan rekaman motion capture dan bukan jaminan akurat secara biomekanik. Utamakan referensi Kacaurajxz yang sudah disediakan; jangan meminta atau mencari video tambahan kecuali user meminta. Catat apa yang benar-benar dapat diamati dan keterbatasannya.
 
 ## 1. Blocking dan tujuan
 Tentukan aksi, arah perhatian dan tujuan karakter; beri titik awal, tujuan, orientasi, jalur jalan, posisi kaki dan jarak lingkungan. Pastikan postur tak terputus antara pinggul, paha, lutut, betis, sepatu dan batang tubuh. Buat pose kontak, transfer beban, passing, langkah, berhenti; tampilkan pose bergerak dan uji sebelum memoles.
