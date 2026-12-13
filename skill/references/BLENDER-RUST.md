@@ -1,0 +1,12 @@
+# Workflow Blender + Rust
+
+Permintaan "Blender Rust" atau "pakai Rust" harus ditangani sebagai permintaan aktif, bukan ditolak hanya karena engine belum terinstal. Solusi yang sudah dicoba pada proyek ini: **Blender** membentuk karakter/animasi dan ekspor pose GLB, **Jolteon** (renderer berbasis Rust) merender frame, **FFmpeg** menyatukan frame dan audio. Jolteon bukan distribusi Blender resmi berbasis Rust dan bukan fitur internal Blender. Sculta adalah alat Rust lain untuk pemodelan/mesh, bukan pengganti otomatis seluruh Blender. Jangan mengklaim ada "Blender versi Rust" atau fitur yang belum dibuktikan.
+
+## Langkah agent
+1. Tanyakan brief wajib (durasi, suara, naskah); acuan visual default Kacaurajxz, **jangan minta referensi lain**. Tunggu persetujuan naskah jika agent membuatnya.
+2. Cek `blender --version`, `cargo --version`, `ffmpeg -version` dan apakah renderer Jolteon tersedia. Jika belum ada, **usahakan menyiapkan alat** sesuai izin dan batas platform: instal Blender, Rust/Cargo dan FFmpeg; clone https://github.com/wrong-nebula/jolteon dan jalankan `cargo build --release -p jolteon-cli` dari repository. Versi dan lingkungan dapat berubah; baca dokumentasi saat itu. Jangan memberi perintah instalasi berbahaya atau mengabaikan izin platform.
+3. Buat atau sesuaikan aset/rig/pose di Blender dengan Python `bpy`; ekspor model/pose ke GLB, dengan kamera dan material sesuai kemampuan importer. Contoh scene dan ekspor ada di `../examples/lampu-ujung-gang/source/`; lihat README contoh mengenai lokasi aset, path absolut dan dependensi. Jangan menganggap skrip contoh langsung berjalan pada mesin berbeda.
+4. Susun scene untuk renderer Jolteon, render uji 1 frame lalu cuplikan pendek, cek kualitas/dukungan tekstur dan normal map. Render rangkaian frame dengan mesin Rust bila berhasil, gabungkan di FFmpeg sesuai fps, durasi dan suara yang disetujui.
+5. Audit kontinuitas, gerak, kontak, tabrakan, material dan audio; perbaiki lalu tinjau lagi. Perbedaan importer/material/normal map tidak boleh disembunyikan. Jika ada fitur tak didukung atau instalasi gagal, laporkan tindakan dan error; jelaskan opsi dan minta persetujuan sebelum beralih ke renderer non-Rust. Jangan bilang "tidak bisa" tanpa terlebih dahulu mencoba sebatas kemampuan dan izin.
+
+Contoh dalam paket adalah pipeline eksperimental pada lingkungan awal, bukan bukti setup berhasil pada semua mesin. Tidak ada binari yang otomatis terinstal; Rust tidak otomatis memperbaiki kualitas animasi atau shader.
