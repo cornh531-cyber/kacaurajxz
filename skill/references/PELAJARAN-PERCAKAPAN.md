@@ -4,7 +4,7 @@ Catatan yang bisa dipakai ulang untuk video baru, bukan spesifikasi yang selalu 
 
 ## Alur kerja wajib
 - Tanyakan durasi dan apakah ingin suara, berikut jenis suara, bahasa, rasio, gaya dan naskah. Jika naskah user tersedia, gunakan; kalau belum, susun dan **tunggu persetujuan** sebelum produksi.
-- Blender wajib; saat user memilih Rust, gabungkan Blender untuk persiapan/ekspor pose dengan renderer Rust yang tersedia dan diverifikasi, bukan menyebut Blender sebagai Rust. Jangan klaim Rust otomatis memperbaiki visual.
+- Blender wajib; saat user memilih Rust, gabungkan Blender untuk persiapan/ekspor pose dengan renderer Jolteon Rust; upayakan setup jika belum tersedia, bukan menyebut Blender sebagai Rust. Jangan klaim Rust otomatis memperbaiki visual.
 - Target inspeksi: bersih, rapi dan tidak ada penetrasi, elemen salah posisi/melayang atau keluar batas tanpa alasan. Jika tidak lolos atau tak terverifikasi, laporkan; jangan klaim audit sukses.
 
 ## Koreksi visual dan gerak
